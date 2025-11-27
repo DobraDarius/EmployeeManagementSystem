@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EmployeeManagement.App/EmployeeManagement.App.csproj" />
+  <Project Path="EmployeeManagement.Core/EmployeeManagement.Core.csproj" />
+  <Project Path="EmployeeManagement.Data/EmployeeManagement.Data.csproj" />
+  <Project Path="EmployeeManagement.Services/EmployeeManagement.Services.csproj" />
+</Solution>
